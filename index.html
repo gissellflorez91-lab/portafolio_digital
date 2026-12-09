@@ -129,7 +129,7 @@ footer a{color:var(--acc)}
   <div class="wrap">
     <h2>Proyectos</h2>
     <p class="mute mt-3 lead">Casos reales y demostrativos: el reto, la estrategia y lo que obtuve.</p>
-    <div id="projects" class="grid gap-6 mt-10 lg:grid-cols-3"></div>
+    <div id="projects" class="grid gap-6 mt-10 md:grid-cols-2"></div>
   </div>
 </section>
 
@@ -204,9 +204,7 @@ const PROYECTOS = [
     reto:"Construir y posicionar una marca de belleza especializada en pestañas pelo a pelo, con servicios personalizados a domicilio y en estudio en casa.",
     estrategia:"Branding en Canva y producción de Reels/videos de antes y después en CapCut y Edits enfocados en generar confianza y atraer clientas locales.",
     resultado:"Experiencia real en marketing local, creación de comunidad, atención al cliente y conversión en redes sociales.",
-    tags:["Canva","CapCut","Edits","Reels","Marketing local"] },
-  { pendiente:true, tipo:"Proyecto universitario", titulo:"Próximo caso de estudio académico",
-    reto:"", estrategia:"", resultado:"", tags:["Análisis","Campaña"] }
+    tags:["Canva","CapCut","Edits","Reels","Marketing local"] }
 ];
 const step = (l,t) => `<div class="step"><b>${l}</b><p>${t}</p></div>`;
 document.getElementById('projects').innerHTML = PROYECTOS.map((p,i) => p.pendiente
